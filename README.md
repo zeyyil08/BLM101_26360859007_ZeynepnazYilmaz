@@ -1,5 +1,7 @@
 # BLM101_26360859007_ZeynepnazYilmaz
-Bilgisayar Mühendisliğine Giriş 101 1.Dönem Proje Ödevi
+Zeynepnaz YILMAZ 26360859007
+Bilgisayar Mimarisi ve Bit Düzeyinde İşlemler
+(Bit Maskeleme Paneli)
 
 •Sanal Donanım Durum Paneli (Bit Maskeleme Konsolu):
 

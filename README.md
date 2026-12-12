@@ -33,6 +33,7 @@ ________________________________________________________________________________
 •Kurulum ve Çalıştırma:
 
 Proje yalnızca Python'ın standart kütüphanelerini (`os`) kullanır; herhangi bir harici paket kurulumu gerektirmez.
+Projenin sorunsuz çalışabilmesi için sisteminizde Python 3.10 veya üzeri bir sürümün yüklü olması gerekmektedir.
 _________________________________________________________________________________________________
 •Algoritmik Mantık (Bitwise İşlemler)
 Simülatör, menüdeki her işlem için standart aritmetik işlemler yerine doğrudan işlemci seviyesindeki bitsel (bitwise) operatörleri kullanır:
